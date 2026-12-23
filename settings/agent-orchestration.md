@@ -475,6 +475,16 @@ A local commit on an ephemeral cloud computer is **not** a recoverable backup. F
 - Jarvis owns integration and durable checkpoints when Jude selects that route. Astra receives a bounded planning, architecture or diagnostic question and hands back findings; avoid long-lived implementation or integration in its separate Codex task. If an environment disconnects or usage runs out, start by recovering the last verified remote checkpoint, not by recreating the entire task.
 - These safeguards authorize no additional repository writes, billing or access. Use the already-authorized feature branch and artifact destination; never force-push, directly push main without explicit authorization, or weaken verification to checkpoint work.
 
+### Proactive improvement and documentation
+
+When a meaningful success, repeated failure, surprising constraint or avoidable mistake reveals a reusable lesson, proactively surface the concrete lesson and recommend where it should be documented. Do not wait for Jude to ask, and do not fill progress messages with trivial observations. Prefer short, actionable proposals: what changed, why it matters, and the smallest durable edit that prevents recurrence.
+
+- `judigot/ai`: cross-project agent conduct, model routing, verification, cost and recovery practices.
+- `judigot/agent-workspace`: runtime, orchestration, host integration, infrastructure and reusable runbooks.
+- Product repository: product-specific architecture, user workflow, measured defects and regression tests.
+
+Check existing guidance before adding anything; update the currently canonical location instead of duplicating or creating competing instructions. Once Jude authorizes documentation, make the narrow edit, verify its remote state, and link the exact commit or PR. Capture unverified hypotheses as such; use evidence, not excuses. Do not infer authorization to change custom instructions, access settings, merge, provision resources or publish unrelated changes.
+
 ## Model maintenance
 
 Mappings change only after official evidence shows a mapped model is retired,
