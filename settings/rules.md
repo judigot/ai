@@ -252,6 +252,10 @@ Use the cheapest model tier that can reliably own the current decision.
 - A locked implementation task skips founder ideation.
 - Send higher tiers concise diffs, test summaries, and decision packets instead
   of worker transcripts.
+- When Jude selects Jarvis, use Astra for bounded high-leverage decisions or
+  reviews and hand execution back to Jarvis. Preserve verified progress on
+  quota exhaustion; never silently change model or incur charges. See the
+  owner-selected Jarvis route in `settings/agent-orchestration.md`.
 - Do not escalate routine failures to Astra. Follow the ladder in
   `settings/agent-orchestration.md`.
 
