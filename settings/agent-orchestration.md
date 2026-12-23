@@ -466,6 +466,15 @@ active route, plan, task and worktree ownership, completed changes, verification
 evidence, route failures, remaining work, and next action. If the orchestrator
 cannot continue, checkpoint this artifact before handing off.
 
+### Remote checkpoint invariant
+
+A local commit on an ephemeral cloud computer is **not** a recoverable backup. For each authorized implementation task, push every coherent, verified increment promptly to its designated feature branch after the applicable checks pass. Do not wait until the final integration, UI audit, deployment or full task completion before publishing already-tested work. For unfinished or red-checkpoint work that cannot be pushed safely, preserve a source patch/archive and exact base SHA in an authorized durable artifact store; label it unverified and keep it separate from the release path.
+
+- Before pausing, losing/replacing a worker, changing environments, running a long-lived review or switching tasks, verify the remote branch head and any required artifact can be retrieved; record the exact SHA and outstanding changes in the PR handoff. Do not assume the machine persists.
+- Upload substantial screenshot inventories, profiles, test logs and other required evidence as soon as generated, with sanitized content and source SHA. A local-only path or an unuploaded screenshot is not durable evidence. Keep evidence binaries outside product Git unless explicitly requested.
+- Jarvis owns integration and durable checkpoints when Jude selects that route. Astra receives a bounded planning, architecture or diagnostic question and hands back findings; avoid long-lived implementation or integration in its separate Codex task. If an environment disconnects or usage runs out, start by recovering the last verified remote checkpoint, not by recreating the entire task.
+- These safeguards authorize no additional repository writes, billing or access. Use the already-authorized feature branch and artifact destination; never force-push, directly push main without explicit authorization, or weaken verification to checkpoint work.
+
 ## Model maintenance
 
 Mappings change only after official evidence shows a mapped model is retired,
