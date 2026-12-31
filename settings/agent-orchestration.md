@@ -8,9 +8,7 @@ implementation so model cost scales with the value of the work.
 Keep job handoffs short. Standing rules live in `settings/rules.md` (read
 first); do not restate them in every brief.
 
-1. Ask the user which model to use before every job (for example Cursor Auto,
-   Sol, or Astra). Do not start work until they choose, unless this session
-   already has an explicit model selection.
+1. Resolve the applicable owner-selected project, session or task route before starting work. Reuse an existing explicit selection within its approved scope, including its provider, model, reasoning level, executor, host and allowance where specified. Ask for any material missing choice or change before proceeding. Never silently switch providers, models, execution routes or billing. An approved preference order does not independently authorize fallback.
 2. Relay the user's message near-verbatim. Add one line of repo/branch context
    (repository name and current or target branch). Do not write a long restated
    brief.
@@ -397,8 +395,11 @@ Treat expensive-model tokens as a scarce architectural resource.
 
 - Astra should receive the smallest sufficient context and return the shortest
   useful decision.
-- Do not send Astra worker transcripts, repository-wide scans, CI logs, routine
-  diffs, or implementation details.
+- Do not send Astra worker transcripts, repository-wide scans, routine CI logs,
+  routine diffs, or unrelated implementation details. Independent exact-candidate
+  review requires access to the relevant immutable diff and verification evidence.
+  Supply that material directly or through authorized repository access, without
+  sensitive logs or unrelated transcripts.
 - Terra should consume concise founder pitches and produce complete contracts.
 - Luna should consume complete contracts and do the token-heavy execution.
 - Prefer Git diffs, test summaries, and PR-shell completion reports over replaying
@@ -408,13 +409,28 @@ Treat expensive-model tokens as a scarce architectural resource.
 
 ## Owner-selected Jarvis execution route
 
-When Jude chooses Jarvis (ChatGPT Dot) to perform a project, keep it as the execution manager. Use Astra only for a short, owner-selected architecture decision, difficult root-cause review, or independent review that genuinely benefits from its reasoning. Hand the decision back to Jarvis as soon as the high-leverage question is answered; do not keep Astra running routine coding, broad screenshot capture, formatting, tests, Git operations or deployments. Jarvis performs these directly on an authorized workspace and runs the same verification gates as any worker. This is an explicit route choice for the session, **not** a change to the existing Terra/Luna/other-provider defaults.
+Jarvis is the execution manager whenever Jude selects it for a project. The owner-selected route determines who implements, tests, integrates and publishes. This section grants no additional access, spending, publication or production authority.
 
-- Before starting a separate model task, confirm model, reasoning level, provider and applicable allowance; do not silently switch providers, use paid API credits or overages. Direct Jarvis work on a session already assigned to Jarvis does not require a new model selection for every mechanical step.
-- Give Astra a bounded question, relevant immutable repo/branch/PR context and measured evidence; ask for a concise decision, concrete changes, tests, limits and stopping point. Review its output and use the cheapest authorized executor for the remaining tasks.
-- Preserve progress continuously in the branch/PR and a concise handoff: exact SHA, isolated checkout, pending changes, commands and results, reproduction or screenshot artifacts, decisions, known failures and next step. Use Git, not conversation retention, as the durable source of truth. Keep sensitive evidence out of commits and logs.
-- If a selected Codex task hits its shared usage limit, do not buy credits, restart the full job, or silently switch models. Inspect the existing task's valid work and test artifacts. If Jude has chosen Jarvis execution, resume the unfinished work directly in its isolated workspace, reconcile concurrent changes, run full affected verification, and publish only as authorized. Otherwise ask or wait for the chosen route to recover.
-- Distinguish Dot's direct-work allowance from a separate Work/Codex task's shared allowance. Do not infer exact quotas or claim unlimited use. [Current OpenAI shared usage guidance](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) is the source for changing account rules.
+**Current personal JARVIS route (December 31, 2026)**
+
+- Jarvis coordinates T3 workers, inspects actual changes, verifies evidence, integrates reviewed increments and manages authorized delivery. T3 workers implement and test. Preserve explicitly authorized narrow direct exceptions.
+- Use the existing selected Cursor Auto implementation session. Codex and then Antigravity are alternative candidates only when their exact execution route, provider allowance and owner authorization are confirmed. Never switch silently.
+- Use Astra High for substantial planning, consequential architectural or root-cause decisions and mandatory independent final review of the exact combined implementation candidate. Reuse accepted decisions until relevant requirements, evidence or risks change. Keep routine implementation and verification with the designated executor.
+- Use one persistent parent for dependent work. Use native subagents for bounded investigation and T3-delegated children for independent deliverables when they improve verified delivery time. Assign exclusive ownership and isolated worktrees for parallel writers. Keep one shared writer per project. Do not create grandchildren.
+- Use separate top-level threads for genuinely independent workstreams requiring independent continuity; explain meaningful splits and ask Jude before splitting. Separate threads and worktrees provide no general credential-isolation guarantee.
+- The dedicated personal-development EC2 may serve as the ordinary development boundary. Apply stronger controls where concrete client, production or credential risks require them. Preserve trusted execution requirements and verify actual provider restrictions before relying on them. Prefer scoped trusted operations that return sanitized results without exposing secrets to agents.
+- Qualify required capabilities by harmless representative checks and reuse applicable evidence while the route remains unchanged. Revalidate affected capabilities after relevant changes, failures or evidence of drift. Timebox diagnosis, escalate actual blockers promptly and keep optional infrastructure off the delivery path.
+- On the current 4-vCPU/16-GB host, begin with at most two heavy implementation workers, one heavy build/test workload and one browser suite at a time across the host. Observe stricter existing limits. Reconsider capacity using measured throughput, contention, rework and cost.
+
+**Other owner-selected routes**
+
+Jude may explicitly select direct Jarvis execution or another supported workflow for a different project or session. Direct execution is available only where specifically selected and authorized. Preserve existing Terra, Luna, Grok-host, cloud and trusted GitHub Actions policies outside this scope.
+
+**Interruption and recovery**
+
+Preserve the exact branch, SHA, workspace, uncommitted changes, evidence, decisions and next action. Inspect completed work before replacement or resumption. Resume unfinished work using the authorized route. If a required model or allowance becomes unavailable, continue independent authorized work and report any critical-path decision. Never purchase credits, silently change executor or bypass a mandatory review.
+
+Distinguish Dot's direct-work allowance from a separate Work/Codex task's shared allowance. Do not infer exact quotas or claim unlimited use. [Current OpenAI shared usage guidance](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits) is the source for changing account rules.
 
 See [Jarvis–Astra workflow](../docs/jarvis-astra-workflow.md) for the practical handoff and Pocket DAW example. Agent Workspace's existing canonical policy reference remains this file.
 
@@ -436,9 +452,7 @@ Git publishing or shared-state commands. See `agents/task-master.md` leaf mode.
 Keep trivial/tightly coupled work with the PR parent. Parallelize only
 independent tasks with non-overlapping writable ownership.
 
-Before every job, ask which model to use. When delegating, relay the user's
-message near-verbatim plus one line of repo/branch context. Do not restate a
-long product brief or duplicate standing rules from `settings/rules.md`.
+Apply the model-selection procedure under Orchestrator briefing. Relay the owner's objective near-verbatim with concise repository and branch context. Add only assignment-specific ownership, interfaces, acceptance checks and stop conditions.
 
 The orchestrator/parent inspects partial changes before replacement, preserves
 valid work, continuously integrates completed shards, and reviews the final diff

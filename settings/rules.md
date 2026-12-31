@@ -320,9 +320,7 @@ agent interfaces according to their actual capabilities.
 
 Do not ask about these. Do ask when the goal, UX, data model, or success criteria are ambiguous — see `settings/workflow.md`.
 
-Always ask which model to use before every job (for example Cursor Auto, Sol, or
-Astra). That question is not covered by these defaults; see
-`settings/agent-orchestration.md`.
+Model and execution-route selection follow [the canonical orchestration policy](agent-orchestration.md#orchestrator-briefing). Reuse an applicable explicit owner selection within its approved scope. Ask when a required choice is missing or changing.
 
 - Stack: `settings/stack.md`. Official skills: `settings/references.md`.
 - TypeScript strict mode, ESM imports

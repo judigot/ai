@@ -1,24 +1,24 @@
 # Jarvis–Astra workflow
 
-Jude's preference, clarified December 23, 2026: use the strongest model selectively for its judgment; let Jarvis carry out the work when its own authorized environment is capable. No permanent runtime or model fallback is implied. The canonical rule is [agent orchestration](../settings/agent-orchestration.md#owner-selected-jarvis-execution-route).
+Jarvis manages delivery under Jude's selected execution route. Astra provides high-value judgment and independent review. Implementation ownership depends on the applicable route. The [canonical orchestration policy](../settings/agent-orchestration.md#owner-selected-jarvis-execution-route) governs selection, authorization and recovery.
 
 ## Roles
 
-| Role | Task | Deliverable |
+| Role | Responsibility | Deliverable |
 | --- | --- | --- |
-| Jarvis | Orchestrate, inspect repo, draft spec/PR shell, implement, test, Git, publish, verify and report | Small commits, durable PR contract, checks and outcome |
-| Astra, explicitly selected | Original architecture, hard root-cause diagnosis or independent high-value review | Short decision/report with evidence, unresolved risks and acceptance checks |
-| Other approved workers | Only if needed for separately authorized bounded work | Isolated code/test evidence; no unapproved provider or billing changes |
+| Jarvis | Coordinate, inspect, verify, integrate and manage authorized delivery | Durable plan, actual diff, evidence and verified outcome |
+| Selected implementation executor | Implement, test and correct assigned work under the approved route | Exact candidate and reproducible evidence |
+| Astra High | Substantial planning, difficult diagnosis and required independent review | Bounded decision or exact-candidate GO/NO-GO |
 
-Astra is not the default executor for a long implementation, visual inventory or CI loop. Jarvis asks for model choice before starting a **separate** model job, while direct work under the selected Jarvis route continues autonomously. Apply the existing contract, scope, permission and CI rules. Do not confuse user approval to review a PR with permission to implement, merge, or deploy it.
+Apply the existing owner-selected model and execution route. Direct Jarvis implementation requires an applicable direct-work selection or explicit exception. Reuse accepted plans and reserve Astra for decisions and required independent reviews. Apply existing contract, scope, permission and CI rules. Approval to review a PR does not authorize implementation, merge or deployment.
 
 ## Handoff
 
 1. Jarvis investigates inexpensive facts and narrows the specific decision Astra should answer. Include immutable repo/branch/head, relevant files, observed symptom, constraints, acceptance criteria and a clear stop condition.
 2. Astra supplies the recommended approach, evidence, why alternatives lose, risks and the minimum test plan. Jarvis reads the answer; do not repeatedly ask Astra to reimplement or rerun the same work.
-3. Jarvis applies the decision, works incrementally and tests the actual user workflow with realistic fixtures. Retain mature reference gates. Check side effects before retrying.
+3. The designated executor applies the decision incrementally and tests the actual user workflow with realistic fixtures. Jarvis inspects the result and verifies evidence. Retain mature reference gates and check side effects before retrying.
 4. Keep commits, PR description, reproducible benchmarks/log summaries, evidence manifest, and current remaining work available to the next executor. Screenshot files/traces belong outside the product Git tree unless expressly requested. Review the actual diffs rather than treating a text report as proof.
-5. If the Codex allowance runs out, preserve the existing workspace/branch, review uncommitted changes and failed tests, and resume only missing work using Jarvis if that route is already authorized. Never purchase credits, change model or resume an expensive worker just because quota is low. Send Jude concise linked progress and report remaining physical-device or permission limitations honestly.
+5. If an allowance is exhausted, preserve the workspace, branch, changes, evidence and unresolved work. Resume only through an applicable authorized route. Direct Jarvis execution requires existing authorization for that scope. Never purchase credits or silently change models. Send Jude concise linked progress and report physical-device or permission limitations honestly.
 
 ## Concrete lesson from Pocket DAW
 
